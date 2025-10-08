@@ -7,6 +7,7 @@ import { RouterProvider } from "react-router/dom";
 import Root from "./pages/Root/Root.jsx";
 import Home from "./pages/Home/Home.jsx";
 import AllApp from "./pages/AllApp/AllApp.jsx";
+import NoAppFound from "./pages/NoAppFound/NoAppFound.jsx";
 
 const router = createBrowserRouter([
   {
@@ -22,6 +23,10 @@ const router = createBrowserRouter([
         path: "apps",
         loader: () => fetch("./apps.json"),
         Component: AllApp,
+      },
+      {
+        path: "apps/notfound",
+        Component: NoAppFound,
       },
     ],
   },

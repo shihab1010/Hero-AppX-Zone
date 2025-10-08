@@ -2,8 +2,6 @@ import React from "react";
 import { MdOutlineFileDownload } from "react-icons/md";
 import { IoMdStarOutline } from "react-icons/io";
 const SingleApp = ({ app }) => {
-  console.log(app);
-
   return (
     <div className=" bg-white rounded-lg shadow-md overflow-hidden  hover:shadow-lg transition-transform duration-300 hover:scale-105 p-2">
       <img

@@ -1,9 +1,17 @@
 import React from "react";
+import Banner from "../../components/Banner/Banner";
+
+import { useLoaderData } from "react-router";
+import Apps from "../../components/Apps/Apps";
 
 const Home = () => {
+  const allApps = useLoaderData();
+  const slicedApps = allApps.slice(0, 8);
+
   return (
     <div>
-      <h1 className="text-2xl">this is home</h1>
+      <Banner></Banner>
+      <Apps slicedApps={slicedApps}></Apps>
     </div>
   );
 };

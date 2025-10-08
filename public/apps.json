@@ -1,0 +1,542 @@
+[
+  {
+    "image": "https://i.ibb.co.com/DDQHPHLT/demo-app-1.webp",
+    "title": "ChatMaster",
+    "companyName": "TechNova",
+    "id": 1,
+    "description": "A cutting-edge AI chat application for all your messaging needs.",
+    "size": 45,
+    "reviews": 1200,
+    "ratingAvg": 4.5,
+    "downloads": 500000,
+    "ratings": [
+      { "name": "1 star", "count": 50 },
+      { "name": "2 star", "count": 30 },
+      { "name": "3 star", "count": 100 },
+      { "name": "4 star", "count": 300 },
+      { "name": "5 star", "count": 720 }
+    ]
+  },
+  {
+    "image": "https://i.ibb.co.com/kgjdrB5m/demo-app-2.webp",
+    "title": "FitTrack",
+    "companyName": "HealthCorp",
+    "id": 2,
+    "description": "Track your fitness goals and monitor daily activity easily.",
+    "size": 60,
+    "reviews": 900,
+    "ratingAvg": 4.2,
+    "downloads": 350000,
+    "ratings": [
+      { "name": "1 star", "count": 40 },
+      { "name": "2 star", "count": 20 },
+      { "name": "3 star", "count": 80 },
+      { "name": "4 star", "count": 200 },
+      { "name": "5 star", "count": 560 }
+    ]
+  },
+  {
+    "image": "https://i.ibb.co.com/tS7rX0s/demo-app-3.webp",
+    "title": "PhotoMagic",
+    "companyName": "PixelWorks",
+    "id": 3,
+    "description": "Edit photos like a pro with advanced filters and tools.",
+    "size": 75,
+    "reviews": 1500,
+    "ratingAvg": 4.7,
+    "downloads": 800000,
+    "ratings": [
+      { "name": "1 star", "count": 30 },
+      { "name": "2 star", "count": 25 },
+      { "name": "3 star", "count": 95 },
+      { "name": "4 star", "count": 350 },
+      { "name": "5 star", "count": 1000 }
+    ]
+  },
+  {
+    "image": "https://i.ibb.co.com/yFBRP886/demo-app-4.webp",
+    "title": "NoteFlow",
+    "companyName": "BrainyApps",
+    "id": 4,
+    "description": "Organize your notes, tasks, and ideas in one app.",
+    "size": 20,
+    "reviews": 600,
+    "ratingAvg": 4.0,
+    "downloads": 250000,
+    "ratings": [
+      { "name": "1 star", "count": 20 },
+      { "name": "2 star", "count": 40 },
+      { "name": "3 star", "count": 100 },
+      { "name": "4 star", "count": 180 },
+      { "name": "5 star", "count": 260 }
+    ]
+  },
+  {
+    "image": "https://i.ibb.co.com/My0Tm1NQ/demo-app-5.webp",
+    "title": "TravelBuddy",
+    "companyName": "Wanderlust Inc.",
+    "id": 5,
+    "description": "Plan your trips and explore destinations with ease.",
+    "size": 50,
+    "reviews": 1100,
+    "ratingAvg": 4.3,
+    "downloads": 450000,
+    "ratings": [
+      { "name": "1 star", "count": 35 },
+      { "name": "2 star", "count": 25 },
+      { "name": "3 star", "count": 150 },
+      { "name": "4 star", "count": 300 },
+      { "name": "5 star", "count": 590 }
+    ]
+  },
+  {
+    "image": "https://i.ibb.co.com/Lhh982jL/demo-app-6.webp",
+    "title": "GameSphere",
+    "companyName": "FunLabs",
+    "id": 6,
+    "description": "Discover and play the latest mobile games.",
+    "size": 80,
+    "reviews": 2000,
+    "ratingAvg": 4.6,
+    "downloads": 900000,
+    "ratings": [
+      { "name": "1 star", "count": 40 },
+      { "name": "2 star", "count": 30 },
+      { "name": "3 star", "count": 180 },
+      { "name": "4 star", "count": 520 },
+      { "name": "5 star", "count": 1230 }
+    ]
+  },
+  {
+    "image": "https://i.ibb.co.com/DDQHPHLT/demo-app-1.webp",
+    "title": "MindRelax",
+    "companyName": "ZenTech",
+    "id": 7,
+    "description": "Meditation and mindfulness exercises to reduce stress.",
+    "size": 35,
+    "reviews": 700,
+    "ratingAvg": 4.1,
+    "downloads": 300000,
+    "ratings": [
+      { "name": "1 star", "count": 25 },
+      { "name": "2 star", "count": 15 },
+      { "name": "3 star", "count": 120 },
+      { "name": "4 star", "count": 220 },
+      { "name": "5 star", "count": 320 }
+    ]
+  },
+  {
+    "image": "https://i.ibb.co.com/kgjdrB5m/demo-app-2.webp",
+    "title": "ShopEasy",
+    "companyName": "RetailX",
+    "id": 8,
+    "description": "Your one-stop app for online shopping with great deals.",
+    "size": 55,
+    "reviews": 1300,
+    "ratingAvg": 4.4,
+    "downloads": 600000,
+    "ratings": [
+      { "name": "1 star", "count": 45 },
+      { "name": "2 star", "count": 35 },
+      { "name": "3 star", "count": 120 },
+      { "name": "4 star", "count": 380 },
+      { "name": "5 star", "count": 720 }
+    ]
+  },
+  {
+    "image": "https://i.ibb.co.com/tS7rX0s/demo-app-3.webp",
+    "title": "MusicWave",
+    "companyName": "SoundFlow",
+    "id": 9,
+    "description": "Stream your favorite music anytime, anywhere.",
+    "size": 70,
+    "reviews": 1700,
+    "ratingAvg": 4.5,
+    "downloads": 750000,
+    "ratings": [
+      { "name": "1 star", "count": 35 },
+      { "name": "2 star", "count": 25 },
+      { "name": "3 star", "count": 150 },
+      { "name": "4 star", "count": 500 },
+      { "name": "5 star", "count": 790 }
+    ]
+  },
+  {
+    "image": "https://i.ibb.co.com/yFBRP886/demo-app-4.webp",
+    "title": "LearnMate",
+    "companyName": "EduNext",
+    "id": 10,
+    "description": "Educational resources and courses at your fingertips.",
+    "size": 40,
+    "reviews": 950,
+    "ratingAvg": 4.2,
+    "downloads": 400000,
+    "ratings": [
+      { "name": "1 star", "count": 30 },
+      { "name": "2 star", "count": 25 },
+      { "name": "3 star", "count": 120 },
+      { "name": "4 star", "count": 250 },
+      { "name": "5 star", "count": 525 }
+    ]
+  },
+  {
+    "image": "https://i.ibb.co.com/My0Tm1NQ/demo-app-5.webp",
+    "title": "CookBook",
+    "companyName": "TastyApps",
+    "id": 11,
+    "description": "Recipes, meal plans, and cooking tips for everyone.",
+    "size": 50,
+    "reviews": 850,
+    "ratingAvg": 4.3,
+    "downloads": 350000,
+    "ratings": [
+      { "name": "1 star", "count": 20 },
+      { "name": "2 star", "count": 15 },
+      { "name": "3 star", "count": 100 },
+      { "name": "4 star", "count": 280 },
+      { "name": "5 star", "count": 435 }
+    ]
+  },
+  {
+    "image": "https://i.ibb.co.com/Lhh982jL/demo-app-6.webp",
+    "title": "WeatherNow",
+    "companyName": "ClimateSoft",
+    "id": 12,
+    "description": "Get real-time weather updates and forecasts.",
+    "size": 25,
+    "reviews": 600,
+    "ratingAvg": 4.1,
+    "downloads": 275000,
+    "ratings": [
+      { "name": "1 star", "count": 15 },
+      { "name": "2 star", "count": 25 },
+      { "name": "3 star", "count": 110 },
+      { "name": "4 star", "count": 200 },
+      { "name": "5 star", "count": 250 }
+    ]
+  },
+  {
+    "image": "https://i.ibb.co.com/DDQHPHLT/demo-app-1.webp",
+    "title": "TaskManager",
+    "companyName": "ProductiveApps",
+    "id": 13,
+    "description": "Manage tasks efficiently and increase productivity.",
+    "size": 30,
+    "reviews": 750,
+    "ratingAvg": 4.3,
+    "downloads": 320000,
+    "ratings": [
+      { "name": "1 star", "count": 25 },
+      { "name": "2 star", "count": 20 },
+      { "name": "3 star", "count": 120 },
+      { "name": "4 star", "count": 250 },
+      { "name": "5 star", "count": 335 }
+    ]
+  },
+  {
+    "image": "https://i.ibb.co.com/kgjdrB5m/demo-app-2.webp",
+    "title": "FitMeal",
+    "companyName": "HealthTrack",
+    "id": 14,
+    "description": "Healthy meal plans to help you stay fit.",
+    "size": 45,
+    "reviews": 500,
+    "ratingAvg": 4.0,
+    "downloads": 200000,
+    "ratings": [
+      { "name": "1 star", "count": 10 },
+      { "name": "2 star", "count": 20 },
+      { "name": "3 star", "count": 80 },
+      { "name": "4 star", "count": 150 },
+      { "name": "5 star", "count": 240 }
+    ]
+  },
+  {
+    "image": "https://i.ibb.co.com/tS7rX0s/demo-app-3.webp",
+    "title": "DailyQuotes",
+    "companyName": "InspireMe",
+    "id": 15,
+    "description": "Receive daily motivational quotes to boost your mood.",
+    "size": 15,
+    "reviews": 400,
+    "ratingAvg": 4.1,
+    "downloads": 180000,
+    "ratings": [
+      { "name": "1 star", "count": 10 },
+      { "name": "2 star", "count": 10 },
+      { "name": "3 star", "count": 80 },
+      { "name": "4 star", "count": 120 },
+      { "name": "5 star", "count": 180 }
+    ]
+  },
+  {
+    "image": "https://i.ibb.co.com/yFBRP886/demo-app-4.webp",
+    "title": "BudgetWise",
+    "companyName": "FinancePro",
+    "id": 16,
+    "description": "Track expenses and manage your budget effectively.",
+    "size": 35,
+    "reviews": 650,
+    "ratingAvg": 4.2,
+    "downloads": 300000,
+    "ratings": [
+      { "name": "1 star", "count": 20 },
+      { "name": "2 star", "count": 25 },
+      { "name": "3 star", "count": 100 },
+      { "name": "4 star", "count": 200 },
+      { "name": "5 star", "count": 305 }
+    ]
+  },
+  {
+    "image": "https://i.ibb.co.com/My0Tm1NQ/demo-app-5.webp",
+    "title": "SleepAid",
+    "companyName": "RelaxTech",
+    "id": 17,
+    "description": "Improve your sleep with soothing sounds and tips.",
+    "size": 40,
+    "reviews": 550,
+    "ratingAvg": 4.0,
+    "downloads": 220000,
+    "ratings": [
+      { "name": "1 star", "count": 15 },
+      { "name": "2 star", "count": 20 },
+      { "name": "3 star", "count": 80 },
+      { "name": "4 star", "count": 150 },
+      { "name": "5 star", "count": 285 }
+    ]
+  },
+  {
+    "image": "https://i.ibb.co.com/Lhh982jL/demo-app-6.webp",
+    "title": "LanguageLab",
+    "companyName": "LinguaTech",
+    "id": 18,
+    "description": "Learn new languages through fun and interactive lessons.",
+    "size": 55,
+    "reviews": 800,
+    "ratingAvg": 4.4,
+    "downloads": 380000,
+    "ratings": [
+      { "name": "1 star", "count": 25 },
+      { "name": "2 star", "count": 20 },
+      { "name": "3 star", "count": 100 },
+      { "name": "4 star", "count": 220 },
+      { "name": "5 star", "count": 435 }
+    ]
+  },
+  {
+    "image": "https://i.ibb.co.com/DDQHPHLT/demo-app-1.webp",
+    "title": "NewsPulse",
+    "companyName": "InfoStream",
+    "id": 19,
+    "description": "Stay updated with the latest news from around the world.",
+    "size": 50,
+    "reviews": 950,
+    "ratingAvg": 4.3,
+    "downloads": 420000,
+    "ratings": [
+      { "name": "1 star", "count": 20 },
+      { "name": "2 star", "count": 25 },
+      { "name": "3 star", "count": 120 },
+      { "name": "4 star", "count": 300 },
+      { "name": "5 star", "count": 485 }
+    ]
+  },
+  {
+    "image": "https://i.ibb.co.com/kgjdrB5m/demo-app-2.webp",
+    "title": "MovieStream",
+    "companyName": "CineWorld",
+    "id": 20,
+    "description": "Stream movies and shows anytime with high-quality playback.",
+    "size": 90,
+    "reviews": 1800,
+    "ratingAvg": 4.6,
+    "downloads": 850000,
+    "ratings": [
+      { "name": "1 star", "count": 50 },
+      { "name": "2 star", "count": 40 },
+      { "name": "3 star", "count": 200 },
+      { "name": "4 star", "count": 600 },
+      { "name": "5 star", "count": 910 }
+    ]
+  },
+  {
+    "image": "https://i.ibb.co.com/tS7rX0s/demo-app-3.webp",
+    "title": "PhotoSnap",
+    "companyName": "PixelWorks",
+    "id": 21,
+    "description": "Capture stunning photos with advanced camera features.",
+    "size": 65,
+    "reviews": 1200,
+    "ratingAvg": 4.4,
+    "downloads": 500000,
+    "ratings": [
+      { "name": "1 star", "count": 40 },
+      { "name": "2 star", "count": 30 },
+      { "name": "3 star", "count": 150 },
+      { "name": "4 star", "count": 400 },
+      { "name": "5 star", "count": 580 }
+    ]
+  },
+  {
+    "image": "https://i.ibb.co.com/yFBRP886/demo-app-4.webp",
+    "title": "QuickNotes",
+    "companyName": "BrainyApps",
+    "id": 22,
+    "description": "Jot down notes quickly and organize your thoughts.",
+    "size": 18,
+    "reviews": 550,
+    "ratingAvg": 4.1,
+    "downloads": 200000,
+    "ratings": [
+      { "name": "1 star", "count": 15 },
+      { "name": "2 star", "count": 20 },
+      { "name": "3 star", "count": 80 },
+      { "name": "4 star", "count": 180 },
+      { "name": "5 star", "count": 255 }
+    ]
+  },
+  {
+    "image": "https://i.ibb.co.com/My0Tm1NQ/demo-app-5.webp",
+    "title": "FitRun",
+    "companyName": "HealthCorp",
+    "id": 23,
+    "description": "Track your running performance and reach your fitness goals.",
+    "size": 50,
+    "reviews": 900,
+    "ratingAvg": 4.3,
+    "downloads": 400000,
+    "ratings": [
+      { "name": "1 star", "count": 25 },
+      { "name": "2 star", "count": 20 },
+      { "name": "3 star", "count": 120 },
+      { "name": "4 star", "count": 250 },
+      { "name": "5 star", "count": 485 }
+    ]
+  },
+  {
+    "image": "https://i.ibb.co.com/Lhh982jL/demo-app-6.webp",
+    "title": "StoryTime",
+    "companyName": "InspireMe",
+    "id": 24,
+    "description": "Read and listen to stories for all age groups.",
+    "size": 40,
+    "reviews": 600,
+    "ratingAvg": 4.2,
+    "downloads": 280000,
+    "ratings": [
+      { "name": "1 star", "count": 20 },
+      { "name": "2 star", "count": 15 },
+      { "name": "3 star", "count": 100 },
+      { "name": "4 star", "count": 180 },
+      { "name": "5 star", "count": 285 }
+    ]
+  },
+  {
+    "image": "https://i.ibb.co.com/DDQHPHLT/demo-app-1.webp",
+    "title": "TravelMap",
+    "companyName": "Wanderlust Inc.",
+    "id": 25,
+    "description": "Interactive maps and guides for your adventures.",
+    "size": 60,
+    "reviews": 700,
+    "ratingAvg": 4.3,
+    "downloads": 320000,
+    "ratings": [
+      { "name": "1 star", "count": 25 },
+      { "name": "2 star", "count": 15 },
+      { "name": "3 star", "count": 120 },
+      { "name": "4 star", "count": 200 },
+      { "name": "5 star", "count": 340 }
+    ]
+  },
+  {
+    "image": "https://i.ibb.co.com/kgjdrB5m/demo-app-2.webp",
+    "title": "MindPuzzle",
+    "companyName": "FunLabs",
+    "id": 26,
+    "description": "Brain games to improve memory and concentration.",
+    "size": 35,
+    "reviews": 500,
+    "ratingAvg": 4.0,
+    "downloads": 180000,
+    "ratings": [
+      { "name": "1 star", "count": 15 },
+      { "name": "2 star", "count": 10 },
+      { "name": "3 star", "count": 90 },
+      { "name": "4 star", "count": 140 },
+      { "name": "5 star", "count": 245 }
+    ]
+  },
+  {
+    "image": "https://i.ibb.co.com/tS7rX0s/demo-app-3.webp",
+    "title": "SoundScape",
+    "companyName": "ZenTech",
+    "id": 27,
+    "description": "Relax with soothing ambient sounds and music.",
+    "size": 30,
+    "reviews": 450,
+    "ratingAvg": 4.1,
+    "downloads": 160000,
+    "ratings": [
+      { "name": "1 star", "count": 10 },
+      { "name": "2 star", "count": 15 },
+      { "name": "3 star", "count": 70 },
+      { "name": "4 star", "count": 130 },
+      { "name": "5 star", "count": 225 }
+    ]
+  },
+  {
+    "image": "https://i.ibb.co.com/yFBRP886/demo-app-4.webp",
+    "title": "QuickShop",
+    "companyName": "RetailX",
+    "id": 28,
+    "description": "Shop online with speed and convenience.",
+    "size": 55,
+    "reviews": 950,
+    "ratingAvg": 4.4,
+    "downloads": 420000,
+    "ratings": [
+      { "name": "1 star", "count": 30 },
+      { "name": "2 star", "count": 20 },
+      { "name": "3 star", "count": 130 },
+      { "name": "4 star", "count": 300 },
+      { "name": "5 star", "count": 470 }
+    ]
+  },
+  {
+    "image": "https://i.ibb.co.com/My0Tm1NQ/demo-app-5.webp",
+    "title": "CinemaTime",
+    "companyName": "CineWorld",
+    "id": 29,
+    "description": "Latest movie schedules, trailers, and reviews.",
+    "size": 65,
+    "reviews": 800,
+    "ratingAvg": 4.3,
+    "downloads": 350000,
+    "ratings": [
+      { "name": "1 star", "count": 25 },
+      { "name": "2 star", "count": 20 },
+      { "name": "3 star", "count": 110 },
+      { "name": "4 star", "count": 220 },
+      { "name": "5 star", "count": 425 }
+    ]
+  },
+  {
+    "image": "https://i.ibb.co.com/Lhh982jL/demo-app-6.webp",
+    "title": "LearnHub",
+    "companyName": "EduNext",
+    "id": 30,
+    "description": "Access thousands of courses and tutorials online.",
+    "size": 70,
+    "reviews": 1100,
+    "ratingAvg": 4.5,
+    "downloads": 500000,
+    "ratings": [
+      { "name": "1 star", "count": 35 },
+      { "name": "2 star", "count": 25 },
+      { "name": "3 star", "count": 150 },
+      { "name": "4 star", "count": 320 },
+      { "name": "5 star", "count": 570 }
+    ]
+  }
+]

@@ -1,7 +1,7 @@
 import React from "react";
 import logoImg from "../../assets/logo.png";
 import { FaGithub } from "react-icons/fa";
-import { NavLink } from "react-router";
+import { Link, Links, NavLink } from "react-router";
 
 const Navbar = () => {
   const link = (
@@ -21,7 +21,7 @@ const Navbar = () => {
 
       <li>
         <NavLink
-          to="/app"
+          to="/apps"
           className={({ isActive }) =>
             isActive
               ? "text-blue-500 underline underline-offset-4 font-semibold"
@@ -48,7 +48,7 @@ const Navbar = () => {
   );
 
   return (
-    <div className="navbar bg-base-100 shadow-sm">
+    <div className="navbar bg-base-100 shadow-sm max-w-11/12 mx-auto">
       <div className="navbar-start">
         <div className="dropdown">
           <div tabIndex={0} role="button" className="btn btn-ghost lg:hidden">
@@ -75,22 +75,27 @@ const Navbar = () => {
             {link}
           </ul>
         </div>
-        <div className="flex items-center space-x-1">
-          <img className="w-[40px] h-[40px]" src={logoImg} alt="" />
-          <a className="btn  text-xl text-transparent bg-clip-text bg-gradient-to-r from-[#632EE3] to-[#9F62F2] ">
-            {" "}
-            HERO.IO
-          </a>
-        </div>
+        <Link to="/">
+          <div className="flex items-center space-x-1">
+            <img className="w-[40px] h-[40px]" src={logoImg} alt="" />
+            <span className="btn  text-xl text-transparent bg-clip-text bg-gradient-to-r from-[#632EE3] to-[#9F62F2] ">
+              {" "}
+              HERO.IO
+            </span>
+          </div>
+        </Link>
       </div>
       <div className="navbar-center hidden lg:flex">
         <ul className="menu menu-horizontal px-1">{link}</ul>
       </div>
       <div className="navbar-end">
-        <a className="btn text-white bg-gradient-to-r from-[#632EE3] to-[#9F62F2]">
+        <Link
+          className="btn text-white bg-gradient-to-r from-[#632EE3] to-[#9F62F2]"
+          to="https://github.com/shihab1010"
+        >
           <FaGithub />
           Contribute
-        </a>
+        </Link>
       </div>
     </div>
   );

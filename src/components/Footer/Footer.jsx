@@ -3,7 +3,7 @@ import logoImg from "../../assets/logo.png";
 
 const Footer = () => {
   return (
-    <div className="bg-black text-gray-300 px-6 py-12 pt-10">
+    <div className="bg-black text-gray-300  py-12 ">
       <div className="max-w-11/12 mx-auto">
         <div className="grid md:grid-cols-5 gap-8 items-start">
           <div className="">

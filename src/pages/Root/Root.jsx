@@ -5,9 +5,12 @@ import Footer from "../../components/Footer/Footer";
 
 const Root = () => {
   return (
-    <div className="max-w-11/12 mx-auto">
+    <div className="">
       <Navbar></Navbar>
-      <Outlet></Outlet>
+      <div className="bg-[#D2D2D2]">
+        <Outlet></Outlet>
+      </div>
+
       <Footer></Footer>
     </div>
   );

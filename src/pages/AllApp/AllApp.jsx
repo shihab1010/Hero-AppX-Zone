@@ -1,4 +1,4 @@
-import { useLoaderData, useNavigate } from "react-router";
+import { useLoaderData } from "react-router";
 import SingleApp from "../../components/SingleApp/SingleApp";
 import SearchBar from "../../components/SearchBar/SearchBar";
 import { useState } from "react";

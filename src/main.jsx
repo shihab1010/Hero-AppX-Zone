@@ -1,19 +1,21 @@
-import { StrictMode } from "react";
+import { StrictMode, Suspense } from "react";
 import { createRoot } from "react-dom/client";
 import "./index.css";
 import App from "./App.jsx";
 import { createBrowserRouter } from "react-router";
-import { RouterProvider } from "react-router/dom";
+import { RouterProvider } from "react-router";
 import Root from "./pages/Root/Root.jsx";
 import Home from "./pages/Home/Home.jsx";
 import AllApp from "./pages/AllApp/AllApp.jsx";
 import NoAppFound from "./pages/NoAppFound/NoAppFound.jsx";
 import AppDetails from "./pages/AppDetails/AppDetails.jsx";
+import NoPageFound from "./pages/NoPageFound/NoPageFound.jsx";
 
 const router = createBrowserRouter([
   {
     path: "/",
     Component: Root,
+    errorElement: <NoPageFound />,
     children: [
       {
         index: true,
@@ -26,9 +28,14 @@ const router = createBrowserRouter([
         Component: AllApp,
       },
       {
-        path: "/apps/:id",
-        loader: () => fetch("./apps.json"),
+        path: "apps/:id",
+        loader: () => fetch("/apps.json"),
         Component: AppDetails,
+        errorElement: <NoAppFound />,
+      },
+      {
+        path: "error",
+        element: <NoAppFound />,
       },
     ],
   },

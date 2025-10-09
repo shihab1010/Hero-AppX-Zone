@@ -1,25 +1,39 @@
-import { useLoaderData } from "react-router";
+import { useLoaderData, useNavigate, useNavigation } from "react-router";
 import SingleApp from "../../components/SingleApp/SingleApp";
 import SearchBar from "../../components/SearchBar/SearchBar";
-import { useState } from "react";
+import { useEffect, useState } from "react";
+import LoadingSpinner from "../LoadeingSpinner/LoadingSpinner";
 
 const AllApp = () => {
-  //   const navigate = useNavigate();
+  const navigate = useNavigate();
+
   const allApp = useLoaderData();
   const [searchValue, setSearchValue] = useState("");
   const filteredApps = allApp.filter((app) =>
     app.title.toLowerCase().includes(searchValue)
   );
 
-  //   useEffect(() => {
-  //     if (!filteredApps || filteredApps.length === 0) {
-  //       navigate("/apps/notfound");
-  //     }
-  //   }, [filteredApps, navigate]);
-  if (!filteredApps || filteredApps.length === 0) {
-    <h1 className="text-4xl font-bold text-center mt-3 ">App is Not Found</h1>;
-  }
+  useEffect(() => {
+    if (!filteredApps || filteredApps.length === 0) {
+      navigate("/error");
+    }
+  }, [filteredApps, navigate]);
 
+  const navigation = useNavigation();
+
+  const [showLoading, setShowLoading] = useState(true);
+
+  useEffect(() => {
+    let timer;
+
+    if (navigation.state === "loading") {
+      setShowLoading(true);
+    } else {
+      timer = setTimeout(() => setShowLoading(false), 1000);
+    }
+
+    return () => clearTimeout(timer);
+  }, [navigation.state]);
   return (
     <div className="max-w-11/12 mx-auto py-10">
       <h1 className="text-3xl font-bold text-center">Our All Applications</h1>
@@ -36,12 +50,12 @@ const AllApp = () => {
         ></SearchBar>
       </div>
       <div className="grid grid-cols-2 md:grid-cols-4 gap-4 mt-8">
-        {filteredApps && filteredApps.length > 0 ? (
-          filteredApps.map((app) => <SingleApp key={app.id} app={app} />)
+        {showLoading ? (
+          <div className="grid col-span-4">
+            <LoadingSpinner />
+          </div>
         ) : (
-          <h1 className="col-span-2 md:col-span-4 text-4xl font-bold flex items-center justify-center mt-3 text-gray-500">
-            App is Not Found
-          </h1>
+          filteredApps.map((app) => <SingleApp key={app.id} app={app} />)
         )}
       </div>
     </div>

@@ -20,6 +20,7 @@ const AppDetails = () => {
   const intId = parseInt(id);
 
   const allApp = useLoaderData();
+  console.log(allApp, id);
 
   if (!allApp) {
     return (
@@ -51,8 +52,8 @@ const AppDetails = () => {
             Go Back
           </button>
         </div>
-        <div className="flex border border-dashed border-blue-300 rounded-md p-4 w-full max-w-2xl">
-          <div className="flex-shrink-0 w-28 h-28 flex items-center justify-center bg-white rounded-md overflow-hidden">
+        <div className="flex  rounded-md p-4 w-full max-w-2xl">
+          <div className="flex-shrink-0 w-48 h-48 flex items-center justify-center bg-white rounded-md overflow-hidden">
             <img
               src={app.image}
               alt="App Logo"

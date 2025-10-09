@@ -1,8 +1,33 @@
-import React from "react";
+import React, { Suspense, useEffect, useState } from "react";
 import SingleApp from "../SingleApp/SingleApp";
-import { Link } from "react-router";
+import { Link, useNavigate, useNavigation } from "react-router";
+import LoadingSpinner from "../../pages/LoadeingSpinner/LoadingSpinner";
 
 const Apps = ({ slicedApps }) => {
+  // console.log(slicedApps);
+  const navigation = useNavigation();
+
+  const [showLoading, setShowLoading] = useState(true);
+
+  useEffect(() => {
+    let timer;
+
+    if (navigation.state === "loading") {
+      setShowLoading(true);
+    } else {
+      timer = setTimeout(() => setShowLoading(false), 1000);
+    }
+
+    return () => clearTimeout(timer);
+  }, [navigation.state]);
+
+  const navigate = useNavigate();
+  const handleClick = () => {
+    setShowLoading(true);
+    setTimeout(() => {
+      navigate("/apps");
+    }, 1000);
+  };
   return (
     <div>
       <div className="app-card max-w-11/12 mx-auto  pt-10">
@@ -11,16 +36,27 @@ const Apps = ({ slicedApps }) => {
           Explore All Trending Apps on the Market developed by us
         </p>
         <div className="grid grid-cols-2 md:grid-cols-4 gap-4 mt-8">
-          {slicedApps.map((app) => (
+          {showLoading ? (
+            <div className="grid col-span-4">
+              {" "}
+              <LoadingSpinner />
+            </div>
+          ) : (
+            slicedApps.map((app) => (
+              <SingleApp key={app.id} app={app}></SingleApp>
+            ))
+          )}
+          {/* {slicedApps.map((app) => (
             <SingleApp key={app.id} app={app}></SingleApp>
-          ))}
+          ))} */}
         </div>
         <div className="flex items-center justify-center mt-5">
-          <Link to="/apps">
-            <button className="btn px-10 text-white bg-gradient-to-r from-[#632EE3] to-[#9F62F2] mb-10">
-              Show All
-            </button>
-          </Link>
+          <button
+            onClick={handleClick}
+            className="btn px-10 text-white bg-gradient-to-r from-[#632EE3] to-[#9F62F2] mb-10"
+          >
+            Show All
+          </button>
         </div>
       </div>
     </div>

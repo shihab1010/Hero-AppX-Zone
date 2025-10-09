@@ -1,4 +1,7 @@
+import { useNavigation } from "react-router";
 import SingleApp from "../SingleApp/SingleApp";
+import { useEffect, useState } from "react";
+import LoadingSpinner from "../../pages/LoadeingSpinner/LoadingSpinner";
 
 const SearchBar = ({ searchValue, setSearchValue }) => {
   const handleSubmit = (e) => {
@@ -8,8 +11,9 @@ const SearchBar = ({ searchValue, setSearchValue }) => {
 
   const handleSearchChange = (e) => {
     setSearchValue(e.target.value.toLowerCase());
-    // console.log(searchValue);
   };
+
+  // console.log(searchValue);
 
   //   console.log(filteredApps);
 

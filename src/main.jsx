@@ -20,26 +20,26 @@ const router = createBrowserRouter([
     children: [
       {
         index: true,
-        loader: () => fetch("./apps.json"),
+        loader: () => fetch("/apps.json"),
         Component: Home,
       },
       {
-        path: "apps",
+        path: "/apps",
         loader: () => fetch("./apps.json"),
         Component: AllApp,
       },
       {
-        path: "apps/:id",
+        path: "/apps/:id",
         loader: () => fetch("/apps.json"),
         Component: AppDetails,
         errorElement: <NoAppFound />,
       },
       {
-        path: "error",
+        path: "/error",
         element: <NoAppFound />,
       },
       {
-        path: "installation",
+        path: "/installation",
         loader: () => fetch("/apps.json"),
         Component: MyInstallation,
       },

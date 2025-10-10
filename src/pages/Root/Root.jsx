@@ -15,7 +15,7 @@ const Root = () => {
     if (navigation.state === "loading") {
       setShowLoading(true);
     } else {
-      timer = setTimeout(() => setShowLoading(false), 800);
+      timer = setTimeout(() => setShowLoading(false), 600);
     }
 
     return () => clearTimeout(timer);

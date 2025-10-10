@@ -10,12 +10,9 @@ const getStoredApp = () => {
 
 const addToLocalStorage = (id) => {
   const storedApp = getStoredApp();
-  if (storedApp.includes(id)) {
-    alert("already exist");
-  } else {
-    storedApp.push(id);
-    const data = JSON.stringify(storedApp);
-    localStorage.setItem("appList", data);
-  }
+
+  storedApp.push(id);
+  const data = JSON.stringify(storedApp);
+  localStorage.setItem("appList", data);
 };
 export { addToLocalStorage };

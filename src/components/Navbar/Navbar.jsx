@@ -48,7 +48,7 @@ const Navbar = () => {
   );
 
   return (
-    <div className="navbar bg-base-100 shadow-sm max-w-11/12 mx-auto">
+    <div className="navbar bg-base-100  max-w-11/12 mx-auto">
       <div className="navbar-start">
         <div className="dropdown">
           <div tabIndex={0} role="button" className="btn btn-ghost lg:hidden">
@@ -78,7 +78,7 @@ const Navbar = () => {
         <Link to="/">
           <div className="flex items-center space-x-1">
             <img className="w-[40px] h-[40px]" src={logoImg} alt="" />
-            <span className="btn  text-xl text-transparent bg-clip-text bg-gradient-to-r from-[#632EE3] to-[#9F62F2] ">
+            <span className="  text-xl text-transparent bg-clip-text bg-gradient-to-r from-[#632EE3] to-[#9F62F2] ">
               {" "}
               HERO.IO
             </span>

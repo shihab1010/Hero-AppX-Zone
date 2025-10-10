@@ -5,25 +5,25 @@ import Footer from "../../components/Footer/Footer";
 import LoadingSpinner from "../LoadeingSpinner/LoadingSpinner";
 
 const Root = () => {
-  // const navigation = useNavigation();
+  const navigation = useNavigation();
 
-  // const [showLoading, setShowLoading] = useState(false);
+  const [showLoading, setShowLoading] = useState(false);
 
-  // useEffect(() => {
-  //   let timer;
+  useEffect(() => {
+    let timer;
 
-  //   if (navigation.state === "loading") {
-  //     setShowLoading(true);
-  //   } else {
-  //     timer = setTimeout(() => setShowLoading(false), 2000);
-  //   }
+    if (navigation.state === "loading") {
+      setShowLoading(true);
+    } else {
+      timer = setTimeout(() => setShowLoading(false), 800);
+    }
 
-  //   return () => clearTimeout(timer);
-  // }, [navigation.state]);
+    return () => clearTimeout(timer);
+  }, [navigation.state]);
   return (
     <div className="">
       <Navbar></Navbar>
-      {/* {showLoading && <LoadingSpinner />} */}
+      {showLoading && <LoadingSpinner />}
       <div className="bg-[#D2D2D2]">
         <Outlet></Outlet>
       </div>

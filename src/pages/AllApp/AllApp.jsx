@@ -29,7 +29,7 @@ const AllApp = () => {
     if (navigation.state === "loading") {
       setShowLoading(true);
     } else {
-      timer = setTimeout(() => setShowLoading(false), 1000);
+      timer = setTimeout(() => setShowLoading(false), 500);
     }
 
     return () => clearTimeout(timer);

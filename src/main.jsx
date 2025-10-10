@@ -10,6 +10,7 @@ import AllApp from "./pages/AllApp/AllApp.jsx";
 import NoAppFound from "./pages/NoAppFound/NoAppFound.jsx";
 import AppDetails from "./pages/AppDetails/AppDetails.jsx";
 import NoPageFound from "./pages/NoPageFound/NoPageFound.jsx";
+import MyInstallation from "./pages/MyInstalation/MyInstallation.jsx";
 
 const router = createBrowserRouter([
   {
@@ -36,6 +37,11 @@ const router = createBrowserRouter([
       {
         path: "error",
         element: <NoAppFound />,
+      },
+      {
+        path: "installation",
+        loader: () => fetch("/apps.json"),
+        Component: MyInstallation,
       },
     ],
   },

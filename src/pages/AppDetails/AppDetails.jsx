@@ -1,4 +1,4 @@
-import React from "react";
+import React, { useState } from "react";
 import { useLoaderData, useNavigate, useParams } from "react-router";
 import { MdOutlineFileDownload } from "react-icons/md";
 import { IoIosStar } from "react-icons/io";
@@ -13,6 +13,8 @@ import {
   YAxis,
   ResponsiveContainer,
 } from "recharts";
+import swal from "sweetalert";
+import { addToLocalStorage } from "../../components/Utility/utility";
 
 const AppDetails = () => {
   const navigate = useNavigate();
@@ -20,7 +22,6 @@ const AppDetails = () => {
   const intId = parseInt(id);
 
   const allApp = useLoaderData();
-  console.log(allApp, id);
 
   if (!allApp) {
     return (
@@ -40,6 +41,12 @@ const AppDetails = () => {
   }
 
   const RatingData = app.ratings || [];
+  const [isInstalled, setIsInstalled] = useState(false);
+  const handleInstall = (app) => {
+    setIsInstalled(true);
+    swal("Installed Successfully!", "", "success");
+    addToLocalStorage(app.id);
+  };
 
   return (
     <div className="p-4">
@@ -52,7 +59,7 @@ const AppDetails = () => {
             Go Back
           </button>
         </div>
-        <div className="flex  rounded-md p-4 w-full max-w-2xl">
+        <div className="flex flex-col md:flex-row rounded-md p-4 w-full max-w-2xl">
           <div className="flex-shrink-0 w-48 h-48 flex items-center justify-center bg-white rounded-md overflow-hidden">
             <img
               src={app.image}
@@ -106,8 +113,12 @@ const AppDetails = () => {
               </div>
             </div>
 
-            <button className="mt-4 bg-green-500 hover:bg-green-600 text-white text-sm font-semibold py-2 px-5 rounded-md w-fit">
-              Install Now ({app.size} MB)
+            <button
+              disabled={isInstalled}
+              onClick={() => handleInstall(app)}
+              className="mt-4 bg-green-500 hover:bg-green-600 text-white text-sm font-semibold py-2 px-5 rounded-md w-fit"
+            >
+              {isInstalled ? "Installed" : `Install Now (${app.size} MB)`}
             </button>
           </div>
         </div>
